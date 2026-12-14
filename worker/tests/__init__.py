@@ -1,0 +1,1 @@
+"""Synthetic telemetry worker tests."""
